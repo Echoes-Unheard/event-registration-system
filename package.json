@@ -1,0 +1,15 @@
+{
+  "name": "event-registration-system",
+  "version": "1.0.0",
+  "description": "This project implements an event registration and payment system using Supabase Edge Functions and the Lipia Online M-Pesa payment gateway.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "supabase": "^2.76.8"
+  }
+}
